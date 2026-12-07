@@ -1,5 +1,5 @@
 {
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "type": "module",
   "description": "Cloudflare D1 connector exposing the d1 SQL schema with caller-provided Cloudflare credentials.",
